@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10131e" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>年味烟花 · 院子里的新年</title>
+    <script type="module" crossorigin src="./assets/index-D1OY0_Lf.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DmfqeAMH.css">
+  </head>
+  <body>
+    <div id="scene"></div>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">年</span><div><strong>年味烟花</strong><small>院子里的新年</small></div></div>
+      <button class="icon-button" id="soundButton" aria-label="切换声音">♫</button>
+    </header>
+    <main class="interface" id="interfaceRoot">
+      <section class="welcome" id="welcome">
+        <div class="eyebrow"><i></i> 新年夜 · 院落体验</div>
+        <h1>把年，点亮。</h1>
+        <p>和院子里的小伙伴一起过年。<br />挥仙女棒、玩摔炮，再转动加特林连发烟花。</p>
+        <button class="primary-button" id="startButton" disabled><span>小院加载中</span><b>…</b></button>
+        <div class="hint" id="loadHint">正在加载 3D 小院，请稍等</div>
+      </section>
+      <section class="game-ui hidden" id="gameUI">
+        <div class="scene-label"><span class="live-dot"></span> 院子 · 除夕夜</div>
+        <button class="maker-launch" id="makerButton" type="button"><span>✎</span><b>造烟花</b></button>
+        <div class="action-hint" id="actionHint">点击天空放烟花 · 按住拖动画星轨</div>
+        <div class="toolbar">
+          <button class="tool active" data-tool="wand"><span class="tool-icon wand-icon">✳</span><span>仙女棒</span><small>挥一挥</small></button>
+          <button class="tool" data-tool="snap"><span class="tool-icon">✦</span><span>摔炮</span><small>瞄准丢出</small></button>
+          <button class="tool" data-tool="rocket"><span class="tool-icon">↑</span><span>冲天炮</span><small>点天空发射</small></button>
+          <button class="tool" data-tool="fountain"><span class="tool-icon fountain-icon">✺</span><span>地面礼花</span><small>连发绽放</small></button>
+          <button class="tool" data-tool="gatling"><span class="tool-icon gatling-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="4.2"/><circle cx="20" cy="8.5" r="4.2"/><circle cx="30" cy="14.2" r="4.2"/><circle cx="30" cy="25.8" r="4.2"/><circle cx="20" cy="31.5" r="4.2"/><circle cx="10" cy="25.8" r="4.2"/><circle cx="10" cy="14.2" r="4.2"/></svg></span><span>加特林</span><small>拖动瞄准</small></button>
+          <button class="view-button" id="viewButton"><span>◉</span><small>旁观视角</small></button>
+          <button class="view-button" id="photoButton"><span>▣</span><small>留住此刻</small></button>
+          <button class="view-button" id="videoButton"><span>⏺</span><small>录小视频</small></button>
+        </div>
+      </section>
+    </main>
+    <div id="recordBadge" class="record-badge hidden"><i></i><span>录制中</span><b id="recordCount">8</b></div>
+    <div id="aimReticle" class="aim-reticle hidden" aria-hidden="true"><i></i></div>
+    <div id="toast" class="toast"></div>
+  </body>
+</html>
